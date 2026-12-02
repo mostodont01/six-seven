@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "six-seven"
+version = "1.0.0"
+description = "Type 67, get the 6-7 hands in your terminal."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+
+[project.scripts]
+67 = "six_seven.cli:main"
+
+[tool.setuptools]
+packages = ["six_seven"]
